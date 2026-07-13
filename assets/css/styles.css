@@ -4,12 +4,13 @@
 :root {
   --header-height: 3rem;
   --font-semi: 600;
-  /*===== Colores =====*/
-  /*Purple 260 - Red 355 - Blue 224 - Pink 340*/
-  /* HSL color mode */
-  --hue-color: 224;
-  --first-color: hsl(var(--hue-color), 89%, 60%);
-  --second-color: hsl(var(--hue-color), 56%, 12%);
+
+  /* ===== Warna Tema Pink ===== */
+  --first-color: #E91E63;
+  --first-color-alt: #C2185B;
+  --second-color: #2E2E2E;
+  --body-color: #FFF5F8;
+  --container-color: #FFFFFF;
   /*===== Fuente y tipografia =====*/
   --body-font: "Poppins", sans-serif;
   --big-font-size: 2rem;
@@ -44,10 +45,11 @@ html {
 }
 
 body {
-  margin: var(--header-height) 0 0 0;
-  font-family: var(--body-font);
-  font-size: var(--normal-font-size);
-  color: var(--second-color);
+    margin: var(--header-height) 0 0 0;
+    font-family: var(--body-font);
+    font-size: var(--normal-font-size);
+    color: var(--second-color);
+    background: var(--body-color);
 }
 
 h1, h2, p {
@@ -110,7 +112,9 @@ img {
   top: 0;
   left: 0;
   z-index: var(--z-fixed);
-  background-color: #fff;
+  background: rgba(255,255,255,.9);
+  backdrop-filter: blur(15px);
+  box-shadow: 0 5px 20px rgba(233,30,99,.08);
   box-shadow: 0 1px 4px rgba(146, 161, 176, 0.15);
 }
 
@@ -223,12 +227,12 @@ img {
 /*BUTTONS*/
 .button {
   display: inline-block;
-  background-color: var(--first-color);
-  color: #fff;
+  background: linear-gradient(135deg,#E91E63,#F06292);
+  color:#fff;
+  border-radius:12px;
+  transition:.35s;
   padding: 0.75rem 2.5rem;
   font-weight: var(--font-semi);
-  border-radius: 0.5rem;
-  transition: 0.3s;
 }
 .button:hover {
   box-shadow: 0px 10px 36px rgba(0, 0, 0, 0.15);
